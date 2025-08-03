@@ -1,0 +1,212 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .bg-header {
+            background-image: url(image/hero.jpeg);
+            background-size: cover;
+        }
+
+        .bg-about {
+            background-image: url(image/about-us.jpeg);
+            background-size: cover;
+        }
+
+        .bg-follow {
+            background-image: url(image/follow-us.jpeg);
+            background-size: cover;
+        }
+
+        .bg-shadow {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        @font-face {
+            font-family: 'Playball';
+            src: url('font/Playball/Playball-Regular.ttf');
+        }
+
+        .playball {
+            font-family: Playball;
+        }
+    </style>
+</head>
+
+
+<body>
+    <!--header-->
+    <div class="w-full h-dvh bg-header">
+        <div class="bg-shadow w-full h-full">
+            <!--nabvar-->
+            <div class="w-full flex items-center gap-10 p-10 justify-between">
+                <!--logo-->
+                <img src="image/logo.png" alt="logo" class="w-40 h40 rounded-full">
+
+                <!--menu-->
+                <div class="text-white font-semibold text-2xl flex flex-wrap gap-10 justify-center">
+                    <span>Menu</span>
+                    <span>Catering Menu</span>
+                    <span>Contact</span>
+                    <span>Hiring</span>
+                </div>
+                <!--sosmed-->
+                <div class="flex gap-5 justify-center">
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-8 h-8">
+                            <path
+                                d="M22.675 0h-21.35C.597 0 0 .597 0 1.333v21.333C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.466.099 2.797.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.31h3.59l-.467 3.622h-3.123V24h6.116c.73 0 1.324-.597 1.324-1.334V1.333C24 .597 23.403 0 22.675 0z" />
+                        </svg>
+                        <a href="https://www.instagram.com/seperseen?igsh=MWM3cmQxMDVoYzB1NQ=="></a>
+                    </span>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-8 h-8">
+                            <path
+                                d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zm4.75-.75a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5z" />
+                        </svg>
+                    </span>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="pink" class="w-8 h-8">
+                            <path
+                                d="M9.5 3c.828 0 1.5.672 1.5 1.5v9.75a3.75 3.75 0 11-3.75-3.75v-3a.75.75 0 00-1.5 0v3a5.25 5.25 0 105.25 5.25V6.75a3 3 0 01-3-3V3z" />
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <!--title-->
+            <div class="w-full flex justify-center">
+                <div class="flex flex-col items-center">
+                    <div class="playball text-[90px] text-amber-100 font-bold">PIZZA</div>
+                    <div class="text-[85px] text-white font-bold">SIAP SANTAP</div>
+
+                </div>
+
+            </div>
+            <!--title-->
+        </div>
+
+    </div>
+
+    <!--lauch sect-->
+    <div class="w-full bg-white p-20 flex flex-wrap justify-center">
+        <!--text-->
+        <div class="w-full md:w-1/3 text-center p-5 flex flex-col  gap-5">
+            <div class="text-red-600 text-7xl playball">
+                Menu Mantap
+            </div>
+            <strong>2 Potong Pizza dengan topping Mozarela dan taburan Ayam.Dengan Minuman Cola</strong>
+            <span>Pajak 13% (Tambahan Saus)</span>
+
+            <strong>Nasi Goreng (Pedas/Tidak) Toping (Kulit/Sosis/Telur Ceplok)</strong>
+            <span>Pajak 13% (Tambahan Saus)</span>
+
+            <strong>Pecel</strong>
+            <span>Pajak 13% (Tambahan Saus)</span>
+        </div>
+        <!--text-->
+
+        <!--image-->
+        <div class="w-full md:w-1/3 p-5 flex justify-center">
+            <img src="image/special-lunch.jpeg" alt="Menu Mantap" class="size-90 rounded-full">
+        </div>
+        <!--image-->
+
+    </div>
+    <!--end lauch sect-->
+
+    <div class="w-full h-dvh bg-about">
+        <div class="bg-shadow h-full flex justify-center items-center gap-5 p-5">
+            <div class="flex flex-col gap-5 w-1/2">
+                <div class="text-white text-center flex-col italic text-7xl playball">
+                    About Us
+                </div>
+                <span class=" text-white flex-col text-center">Our journey began with a simple belief: great pizza
+                    starts with great dough. That’s why we use a time-tested recipe, allowing our dough to rise slowly
+                    for the perfect texture and flavor. Topped with premium cheeses, locally sourced vegetables, and
+                    savory meats, every bite is a celebration of quality and taste.
+                    From classic Margheritas to bold, creative specialties, our menu has something for everyone. And
+                    with a commitment to friendly service and a warm atmosphere, we’re proud to be your neighborhood
+                    pizza spot.</span>
+                </span>
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <div class="w-full bg-white p-25 h-full gap-5">
+        <!--text-->
+        <div class="w-full items-center ">
+            <div class="text-red-600 text-7xl text-center flex-col playball italic">
+                Hours
+            </div>
+            <div class="w-full justify-center  flex gap-10">
+                <strong>Senin - Kamis</strong>
+                <span>Pajak 13% (Tambahan Saus)</span>
+
+                <strong>Jumat</strong>
+                <span>Pajak 13% (Tambahan Saus)</span>
+
+                <strong>Sabtu</strong>
+                <span>Pajak 13% (Tambahan Saus)</span>
+
+                <strong>Minggu</strong>
+                <span>Pajak 13% (Tambahan Saus)</span>
+            </div>
+        </div>
+    </div>
+
+
+   <!-- Follow Us Section -->
+   <div class="w-full h-1/2 bg-follow relative">
+    <div class="bg-shadow h-full flex flex-col justify-center items-center gap-10 p-5">
+        <div class="flex flex-col gap-5 w-full md:w-1/2 text-center">
+            <div class="text-white italic text-7xl playball">
+                Follow us
+            </div>
+            <span class="text-white text-xl">
+                #800Degrees pizzerianjay
+            </span>
+        </div>
+
+        <div class="flex gap-10 justify-center mt-10">
+            <a href="https://www.instagram.com/seperseen?igsh=MWM3cmQxMDVoYzB1NQ==" target="_blank" class="hover:opacity-80 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-12 h-12">
+                    <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.333v21.333C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.466.099 2.797.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.31h3.59l-.467 3.622h-3.123V24h6.116c.73 0 1.324-.597 1.324-1.334V1.333C24 .597 23.403 0 22.675 0z" />
+                </svg>
+            </a>
+            <a href="#" class="hover:opacity-80 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-12 h-12">
+                    <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zm4.75-.75a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5z" />
+                </svg>
+            </a>
+            <a href="#" class="hover:opacity-80 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-12 h-12">
+                    <path d="M9.5 3c.828 0 1.5.672 1.5 1.5v9.75a3.75 3.75 0 11-3.75-3.75v-3a.75.75 0 00-1.5 0v3a5.25 5.25 0 105.25 5.25V6.75a3 3 0 01-3-3V3z" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="w-full bg-red-600 py-10 text-white text-center">
+    <div class="container mx-auto px-5">
+        <p class="text-xl mb-5">Pizza Siap Santap</p>
+        <p>© 2045 All Rights Reserved</p>
+        <div class="mt-5">
+            <p>Jl. Pizza Mantap No. 123, Kota Pizza</p>
+            <p>Phone: 0821 3597 1476</p>
+            <p>Email: info@pizzasiapantap.com</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+
+</html>
